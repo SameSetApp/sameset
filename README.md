@@ -19,16 +19,18 @@ Nothing is streamed: each person hears the song from their own Live, in full qua
 
 | Live, without saving | After ⌘S / Ctrl+S |
 |---|---|
-| Knobs, mixer, sends and any device parameter | Plug-in presets (Serum, Diva and other VST3/AU) |
-| Clips and notes in Session and Arrangement | Groups and track order |
-| Samples — drop a file in and it lands on every computer | Arrangement automation |
-| New tracks, devices and effects | |
+| Knobs, mixer, sends and any device parameter | Arrangement automation |
+| Clips and notes in Session and Arrangement | Fades, Follow Actions and MPE |
+| Samples — drop a file in and it lands on every computer | From Windows: plug-in presets |
+| New tracks, devices and effects | On Windows: groups and track order, with a quick reopen of the set |
+| From a Mac: plug-in presets (Serum, Diva and other VST3/AU), in a few seconds | |
+| On a Mac: groups and track order, with one macOS permission | |
 
 Also built in: **voice chat** (up to 11 people), optional **shared Play/Stop**, **open rooms** to find someone to make music with right now ([sameset.app/rooms](https://sameset.app/rooms)), and **viewers** who watch and listen in a web browser (Pro and Studio).
 
 ## Requirements
 
-- Ableton Live 12 (Intro, Standard or Suite) for everyone. Different Live 12 updates work together, for example 12.4.16 with 12.4.17.
+- Ableton Live 12.2 or newer (Intro, Standard or Suite) for everyone, and no older than the Live the set was saved in: a set from 12.4 won't open in 12.3, while 12.4.16 and 12.4.17 work together.
 - macOS 13 or newer (Apple silicon and Intel) or Windows 10/11 (64-bit).
 - The same plug-ins on every computer if the set uses them. SameSet lists missing ones before you join.
 - Sounds from Ableton's own packs must be installed by each person. Your own samples travel with the project, so folder paths and User Library locations don't matter.
@@ -61,10 +63,10 @@ Full comparison of Ableton collaboration tools: [sameset.app/ableton-collaborati
 Not built in. As of Live 12.4, Live can sync tempo and stream sound on a local network, but two people can't edit one set together over the internet. SameSet adds that.
 
 **Do new tracks and effects appear only after saving?**
-No. Tracks, devices, effects, clips, notes, knob moves and samples arrive live. Saving is needed for the first share and for plug-in presets, groups and track order, and Arrangement automation.
+No. Tracks, devices, effects, clips, notes, knob moves and samples arrive live. From a Mac, plug-in presets (VST3/AU sounds) go out by themselves too, in a few seconds. Saving (⌘S on Mac, Ctrl+S on Windows) is needed for the first share, for Arrangement automation, fades, Follow Actions and MPE, and on Windows for plug-in presets. Groups and track order move live on a Mac with one macOS permission; without it, and on Windows, they arrive after a save, with a quick reopen of the set.
 
 **Do we need the same version of Live?**
-No. Any Live 12 works with any other Live 12. Only a set saved in the Live 13 beta won't open in Live 12, and SameSet warns about it up front.
+No, but everyone needs Live 12.2 or newer, and no older than the Live the set was saved in: a set from Live 12.4 won't open in 12.3. 12.4.16 and 12.4.17 work together. SameSet tells you up front if your Live is too old.
 
 **Can a Mac and a Windows PC work together?**
 Yes, in the same room.
